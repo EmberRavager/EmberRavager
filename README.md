@@ -19,7 +19,6 @@
 | [**Mini Harness**](https://github.com/EmberRavager/mini-harness) | 用 70 行 Python 搭一个编程 Agent，讲清楚 Harness 如何执行工具、回传结果和控制循环。 |
 | [**Agent Atlas**](https://github.com/EmberRavager/agent-interview) | Agent 工程师面试题库，按 27 个专题整理了 1,000 道题，附参考答案和在线练习。 |
 | [**Learn Life**](https://github.com/EmberRavager/learning-life) | 用交互实验学习计算机和 AI。动手改参数，观察线程调度、数据库事务和模型推理的过程。 |
-| [**Agent Control Desk**](https://github.com/EmberRavager/agent-control-desk) | 在一个桌面应用里给 Codex、Claude Code 等编程助手分派任务、跟踪进度、验收结果。 |
 | [**yw-skills**](https://github.com/EmberRavager/yw-skills) | 8 个可独立安装的 Codex 技能，覆盖技术调研、学习、产品设计、开发、排错和代码审查。 |
 | [**AI Customer Service**](https://github.com/EmberRavager/AICustomerService) | 可嵌入网页的电商 AI 客服系统，支持商品问答、多轮对话和人工接管。 |
 
